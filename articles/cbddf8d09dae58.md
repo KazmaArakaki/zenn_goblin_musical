@@ -124,4 +124,3 @@ Noodlesがあれば、計画と判断をヌードルに置いて、エージェ�
 - [GitHub Noodles is in technical preview — GitHub Changelog](https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/)
 - [About GitHub Noodles — GitHub Docs](https://docs.github.com/en/github-noodles/about-github-noodles)
 - [GitHub Noodles、人間とエージェントの共有ワークスペースを招待制プレビューで公開 — YouTube](https://www.youtube.com/shorts/xosohyH9_V0)
-
