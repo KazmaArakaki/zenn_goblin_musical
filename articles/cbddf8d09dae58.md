@@ -3,7 +3,7 @@ title: "コードを書く前に、判断を置く場所を作れ。GitHub Noodl
 emoji: "🍜"
 type: "tech"
 topics: ["GitHub", "AIエージェント", "GitHubCopilot", "意思決定", "個人開発"]
-published: false
+published: true
 ---
 
 ## 判断したのに、判断が届いていなかった
